@@ -1,0 +1,20 @@
+<form #ngForm (submit)="submitUser()">
+  <label for="nombre">Nombre</label>
+  <input type="text" name="nombre" id="nombre" [(ngModel)]="usuario.nombre" />
+  <br />
+  <br />
+  <label for="apellido">Apellido</label>
+  <input
+    type="text"
+    name="apellido"
+    id="apellido"
+    [(ngModel)]="usuario.apellido"
+  />
+  <br />
+  <br />
+  <label for="email">Email</label>
+  <input type="text" name="email" id="email" [(ngModel)]="usuario.email" />
+  <br />
+  <br />
+  <input type="submit" value="GUARDAR" />
+</form>

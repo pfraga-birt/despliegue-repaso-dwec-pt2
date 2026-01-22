@@ -1,0 +1,11 @@
+<div *ngIf="usuarios.length > 0; else NoUsuarios">
+    <h1>Lista de usuarios</h1>
+    <ul *ngFor="let usuario of usuarios">
+        <li>{{usuario.nombre}} {{usuario.apellido}}</li>
+        <button [routerLink]="['/usuario', usuario.id]">Ver detalles</button>
+    </ul>
+</div>
+
+<ng-template #NoUsuarios>
+    <h1>No hay usuarios</h1>
+</ng-template>
